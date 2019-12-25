@@ -28,3 +28,13 @@ The config file will be generated on the first launch after installing/updating 
 - Boolean
 - Default value: ``True``
 - ``UseCustomFullscreen`` defines if the game should run in full screen with the custom resolution.
+
+``RazerChromaMode = default``
+- String
+- Default value: ``default``
+- ``RazerChromaMode`` defines the mode of Razer Chroma lighting to use. Can only be ``default`` or ``colorful``, anything else will just make it revert to ``default``.
+
+``VSyncCount``
+- Integer
+- Default value: ``0``
+- ``VSyncCount`` defines the amount of VSync to use. Has to be an integer from ``-1`` to ``4``.
