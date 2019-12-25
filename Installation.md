@@ -11,6 +11,6 @@ On the Steam version, this should be `C:\Program Files (x86)\Steam\steamapps\com
 ![OLDTV folder after installing IPA](https://i.ibb.co/BKCfVTh/Screenshot-357.png)
 
 ## Step 3: Installing adVance
-Extract all the contents of adVance's .zip file into the `Plugins` folder that IPA created. The `Plugins` folder should now contain `adVance.dll` and `Corale.Colore.dll`.
+Extract all the contents of adVance's .zip file into the `Plugins` folder that IPA created.
 
-Congratulations! adVance is now installed and you can launch the game normally. The `Patch & Launch` shortcut that IPA created is just for making sure that the game is in a patched state after a game update. (which won't happen anymore)
+Congratulations! adVance is now installed and you can launch the game normally. The `Patch & Launch` shortcut that IPA created is just for making sure that the game is in a patched state after a game update. (which won't happen anymore anyways)
