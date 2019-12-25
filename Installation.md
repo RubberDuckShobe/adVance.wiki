@@ -10,8 +10,6 @@ On the Steam version, this should be `C:\Program Files (x86)\Steam\steamapps\com
 
 ![OLDTV folder after installing IPA](https://i.ibb.co/BKCfVTh/Screenshot-357.png)
 
-If the `Plugins` folder doesn't exist yet, create it or alternatively launch the game once and let it create it for you.
-
 ## Step 3: Installing adVance
 Extract all the contents of adVance's .zip file into the `Plugins` folder that IPA created. The `Plugins` folder should now contain `adVance.dll` and `Corale.Colore.dll`.
 
