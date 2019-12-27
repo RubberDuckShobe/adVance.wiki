@@ -4,6 +4,7 @@
 The config file will be generated on the first launch after installing/updating adVance. It's located in the UserData folder, which is in the same folder as ``V.exe``, the game's executable. For a normal Steam install of the game at the default library location, this would mean the config is located at ``C:\Program Files (x86)\Steam\steamapps\common\V\UserData\adVance.ini``.
 
 ## What does what?
+### ``Configuration`` category
 ``FrameRateCap``
 - Integer
 - Default value: ``300``
@@ -34,7 +35,13 @@ The config file will be generated on the first launch after installing/updating 
 - Default value: ``default``
 - ``RazerChromaMode`` defines the mode of Razer Chroma lighting to use. Can only be ``default`` or ``colorful``, anything else will just make it revert to ``default``.
 
+### ``QualitySettings`` category
 ``VSyncCount``
 - Integer
 - Default value: ``0``
-- ``VSyncCount`` defines the amount of VSync to use. Has to be an integer from ``-1`` to ``4``.
+- ``VSyncCount`` defines the amount of VSync to use. Has to be an integer from ``-1`` to ``4``. If you set it to anything out of that range, it will revert to ``0``.
+
+``AnisotropicFiltering``
+- String
+- Default value: ``disable``
+- ``AnisotropicFiltering`` does exactly what the name suggests, it controls if the game should enable anisotropic filtering or not. Can only be ``disable``, ``enable`` or ``forceenable``, anything else will make it revert to the default value.
