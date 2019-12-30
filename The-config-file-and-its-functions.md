@@ -45,3 +45,6 @@ The config file will be generated on the first launch after installing/updating 
 - String
 - Default value: ``disable``
 - ``AnisotropicFiltering`` does exactly what the name suggests, it controls if the game should enable anisotropic filtering or not. Can only be ``disable``, ``enable`` or ``forceenable``, anything else will make it revert to the default value.
+
+## Reset the config file to the default values
+You messed up and now your game is broken? Simply delete the ``adVance.ini`` file and launch the game. The config file will be generated again with the default values!
