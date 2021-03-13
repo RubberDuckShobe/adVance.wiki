@@ -1,3 +1,6 @@
+# DON'T USE THIS ANYMORE!!! Please use [adVanceBepis](https://github.com/RubberDuckShobe/adVanceBepis) instead. 
+This repo is for the old adVance mod, which is broken and really, really sucks. Also, this uses IPA. Nobody should have to deal with that.
+
 # How to install adVance
 ## Step 1: Download required files
 Go to [adVance's releases page](https://github.com/RubberDuckShobe/adVance/releases) and download a release. **Don't download the source code, download the adVance .zip file!**
